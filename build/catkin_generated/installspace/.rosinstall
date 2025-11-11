@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/enzo/catkin_ws/install/setup.sh
